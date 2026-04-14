@@ -1,0 +1,18 @@
+{
+  "name": "chatapp-pro",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cloudinary": "^1.41.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0",
+    "multer": "^1.4.5",
+    "multer-storage-cloudinary": "^4.0.0",
+    "node-fetch": "^3.3.2"
+  }
+}
